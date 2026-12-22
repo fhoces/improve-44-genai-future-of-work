@@ -1,0 +1,13 @@
+item	printed	this work	result
+main: US share of employment in high-exposure occupations	almost 60 (rule: 57.6 to 62.4)	55.89	miss
+bar of Figure 1, panel 2, USA, read in pixels	59.2	55.89	distance -3.31
+C2 managers, ISCO major group 1	14.4	10.17	distance -4.23
+C2 professionals, ISCO major group 2	just above 15	21.87	reported
+C3 women in high-exposure occupations	68	66.30	distance -1.70
+C3 men in high-exposure occupations	51	46.39	distance -4.61
+C4 above the 80th percentile of AIOE over ISCO codes	almost 30	21.57	reported
+C5 variant a against Table A.6	54.60	56.42	distance +1.82
+variant a: median over the 774 SOC occupations	almost 60 (rule: 57.6 to 62.4)	56.42	miss, not adopted
+variant b: no survey weights	almost 60 (rule: 57.6 to 62.4)	58.58	match, not adopted
+variant c: a worker split equally across the ISCO codes reached	almost 60 (rule: 57.6 to 62.4)	56.13	miss, not adopted
+variant d: employment-weighted averages in the crosswalk	almost 60 (rule: 57.6 to 62.4)	55.41	miss, not adopted

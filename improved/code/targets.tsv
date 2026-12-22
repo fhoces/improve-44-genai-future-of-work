@@ -1,0 +1,9 @@
+item	printed	low	high	decides	source
+main: US share of employment in high-exposure occupations	60	57.6	62.4	yes	note, page 8 (PDF page 10): "Almost 70 and 60 percent of UK and US employment"; band of 4 percent of 60
+bar of Figure 1, panel 2, USA, read in pixels	59.2			no	note, page 8 (PDF page 10), figure; reading good to about 0.3
+C2 managers, ISCO major group 1	14.4			no	companion, page 21 (PDF page 24)
+C2 professionals, ISCO major group 2	just above 15			no	companion, page 21 (PDF page 24)
+C3 women in high-exposure occupations	68			no	companion, page 23 (PDF page 26)
+C3 men in high-exposure occupations	51			no	companion, page 23 (PDF page 26)
+C4 above the 80th percentile of AIOE over ISCO codes	almost 30			no	companion, page 18 (PDF page 21)
+C5 variant a against Table A.6	54.60			no	companion, page 45 (PDF page 48), Table A.6; employment source not named

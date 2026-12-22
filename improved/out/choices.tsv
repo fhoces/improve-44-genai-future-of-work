@@ -1,0 +1,20 @@
+id	choice	default taken	from	stated by the authors?
+K1	main output	share of US employment in high-exposure occupations, note Figure 1 panel 2	plan	yes
+K2	match rule	57.6 to 62.4 (4 percent of 60), below the UK bar of 67.3; distance to the bar of 59.2 reported	plan L5	not applicable
+K3	survey file	2019 ACS 1-year public use person file	plan	year stated, 1-year or 5-year not stated; the sample size in the note points to the 1-year file (C1)
+K4	employed	ESR 1, 2, 4 or 5 (civilian and armed forces, at work or not)	plan	"employed", rule not stated
+K5	ages	16 to 64	companion page 16	yes
+K6	weights	person weight PWGTP	plan	not stated
+K7	exposure index	AIOE by SOC 2010 code as published by Felten, Raj and Seamans (Appendix A, 774 occupations), taken as it is	companion page 9 and 17	yes
+K8	SOC 2010 to ISCO-08	Bureau of Labor Statistics table of links, simple mean over the SOC codes that have an index	companion page 17	yes
+K9	combined ACS codes	the detailed 2018 SOC codes that the Census Bureau's PUMS occupation code list prints under each code; codes with open digits filled from the 2018 SOC, exact codes first; result is a partition (no 2018 code twice, none left out)	plan rule, content from the Census list	not stated
+K10	2018 SOC to 2010 SOC	all links of the Bureau of Labor Statistics table of November 2017, equal	plan	not stated
+K11	ACS code that reaches several ISCO codes	simple mean of AIOE over the distinct ISCO codes reached that have an index; the worker is placed once	plan	not stated
+K12	median	unweighted, over the ISCO-08 four-digit codes that have an index (422 codes; corrected in the second check, see K18)	plan; companion pages 18 and 21 speak of four-digit occupations	in part
+K13	high	strictly above the median	companion page 19 (above)	yes
+K14	workers with no index	left out of the denominator and counted	plan	not stated
+K15	variant a	only the threshold changes: median of AIOE over the 774 SOC occupations	plan	not applicable
+K16	variant d	inside each ISCO code, SOC codes weighted by ACS employment; the employment of an ACS code is split equally over its SOC 2010 codes; simple mean where no SOC code has employment; median taken again	plan names it, detail ours	sensitivity named in companion footnote 20, not shown
+K17	occupation groups in check C2	a worker is split equally over the ISCO codes reached	ours	not stated
+K18	three-digit groups 211 and 315 in the table of links	kept as a place a worker can reach (19-2099 and 53-2022), not counted in the median or in a percentile; the first run counted them. Changed after the main number was known, because the text says so, not because of the result: 55.70 became 55.89	note page 7 (the 436 unit groups, 4-digit); companion page 18 (unique occupation titles at the 4-digit level)	yes
+K19	routes tried after the miss (out/after_routes.tsv)	18 runs, all reported, none adopted: 3 sets of codes by 3 ways to treat several ISCO codes, with and without survey weights	ours, second check	not stated

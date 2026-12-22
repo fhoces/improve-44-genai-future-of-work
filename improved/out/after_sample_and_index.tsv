@@ -1,0 +1,7 @@
+default, as in out/us_high_exposure.csv	55.89
+civilians only	55.94
+only people at work in the survey week	56.04
+exposure index without the repeated rows	55.89
+largest change of an occupation's score without the repeated rows	0.038
+survey codes that change side of the median without the repeated rows	0
+four-digit codes at or below the median, and above it	211 and 211

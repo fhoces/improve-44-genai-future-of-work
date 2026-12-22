@@ -1,0 +1,2 @@
+weight | share 55.89 | managers 10.17 | professionals 21.87 | women 66.30 | men 46.39 | above 80th percentile 21.57
+records | share 58.58 | managers 10.92 | professionals 23.63 | women 69.02 | men 48.82 | above 80th percentile 23.07

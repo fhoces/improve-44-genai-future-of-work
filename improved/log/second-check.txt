@@ -1,0 +1,18 @@
+Tue Dec 22 04:40:02 PST 2026
+Second check. The main number was known before these changes. The first record (frozen-before-main-number.txt) is kept as it was.
+Changed: code/isco.py, code/shares.py, test/second_route.py, test/checks_without_weights.py, run_all.sh, out/choices.tsv (K12, K18, K19). Reason: K18 in out/choices.tsv.
+Added: test/unit_groups.py, test/after_the_miss.py, test/figure6_usa.tsv.
+Not changed: code/extract_acs.py, code/acs_codes.py, code/compare.py, code/targets.tsv (match rule).
+ba5c97a36c0f63e0ca0b723a26bf254e1e463a9e10ba60d5fb486c00e622f2ed  out/choices.tsv
+0c7070bc128413c28a4c125a0206520a6486b53110107cc3675b38f1b4581a8c  code/acs_codes.py
+a33539652145a2a5699704ffa096a478fbe3e675f064f868c010e6779a0d16e6  code/compare.py
+503284a8b56edb57a76a852bcf7d37a763098e7b405a4973bb026aa04bb3137c  code/extract_acs.py
+820ed4b99bddebbb1251325b198efba0c4483da37f46203188ee957334d5de77  code/isco.py
+4d16328fc0c084539d78a7ec4964f3668938c8e6b6b35f6865cbfc1ad9c11456  code/shares.py
+12bd819b1e1610ae87bbfa3d60ce19c6abc53ed56b3ecb6616fef7c580dc8015  code/targets.tsv
+6fdfb519a62be5b7d40804a2776696058a9a713d2f8277ec7fcc6c980633c4ce  test/after_the_miss.py
+959d26a536fd9100d9c68e11908d04d5fb934a2ab51841a984ba56c5c482abdb  test/checks_without_weights.py
+73599ceb68444d558c662bf6f4f63c5dd632258593a4dbfd48d86640041b28fc  test/second_route.py
+02ae32be7f385ff08fa706bba5e589de72b87ec2eae1d65078c7f594b34b7fb4  test/unit_groups.py
+c2b09858f7d45cb41b3e2b41e615bb481d336d6d2c5b229a6e62094cdceb2628  test/figure6_usa.tsv
+Filing, 22 December: the docstring of code/isco.py was reworded and the last line of test/after_the_miss.py now prints counts, not the scores of two codes. No result changed. The hashes above are those before this rewording.

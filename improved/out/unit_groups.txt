@@ -1,0 +1,2 @@
+four-digit codes in the table of links: 436 (expected 436): passed
+median used by the default: -0.02357305 (expected -0.02357305): passed

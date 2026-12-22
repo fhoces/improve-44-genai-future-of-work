@@ -1,0 +1,3 @@
+share, weighted: 55.892227   code/: 55.892227   passed
+share, no weights: 58.578329   code/: 58.578329   passed
+left out: 673321 weighted workers; median -0.02357305 over 422 four-digit ISCO codes

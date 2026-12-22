@@ -1,0 +1,10 @@
+2018 codes that sit in more than one ACS code: []
+components with open digits, as the Census prints them: {'15-20XX': ['15-20XX'], '19-40YY': ['19-40XX', '19-4090'], '25-1000': ['25-1000'], '29-1210': ['29-12XX'], '29-9000': ['29-9000'], '39-1000': ['39-1000'], '51-20XX': ['51-20XX'], '51-91XX': ['51-919X', '51-91XX'], '53-1000': ['53-1000']}
+codes in the file: 529
+not in the Census list: 0 codes, 0.00 percent of employment []
+combined codes: 152 codes, 34.24 percent of employment
+reach no 2018 SOC code: 1 codes, 0.19 percent of employment ['559830']
+reach no ISCO code: 1 codes, 0.19 percent of employment ['559830']
+reach more than one ISCO code: 190 codes, 43.87 percent of employment
+2018 codes assigned to the broad code before them: []
+2018 codes that no ACS code covers: []

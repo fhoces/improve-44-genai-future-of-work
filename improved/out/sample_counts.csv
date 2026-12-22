@@ -1,0 +1,8 @@
+group,records,weighted
+all person records,3239553,328239523
+persons aged 16 to 64,1999462,209464297
+persons aged 16 to 64 with an occupation code,1685718,176762074
+"employed persons, any age",1533286,160034580
+employed persons aged 16 to 64,1409984,150254773
+employed persons aged 16 to 64 with an occupation code,1409984,150254773
+"employed persons aged 16 to 64, armed forces left out",1398355,149026137

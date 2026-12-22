@@ -1,0 +1,19 @@
+codes	several ISCO codes	survey weights	employment kept	main	distance to Figure 6	women	men	above 80th percentile	Professionals	Managers	Clerical support workers	Technicians and associate professionals	Services and sales workers	Craft and related trades workers	Plant and machine operators	Skilled agricultural workers	Elementary occupations
+all codes	split equally	weights	99.81	56.13	19.13	66.41	46.75	23.34	21.92	10.2	9.55	15.13	17.21	8.88	6.64	0.51	9.97
+all codes	split equally	no weights	99.81	58.83	21.99	69.12	49.21	24.97	23.69	10.96	9.59	15.46	16.1	8.6	6.29	0.51	8.81
+all codes	full weight to each	weights	99.81	55.24	27.59	64.98	47.98	20.11	17.85	17.85	6.93	14.45	12.73	7.09	8.69	3.32	11.11
+all codes	full weight to each	no weights	99.81	57.73	31.44	67.81	50.09	21.31	19.16	18.93	6.84	14.72	11.87	6.92	8.22	3.31	10.03
+all codes	lowest code	weights	99.81	56.5	23.61	66.68	47.22	23.94	24.41	10.74	10.31	15.32	16.85	8.69	6.15	0.75	6.78
+all codes	lowest code	no weights	99.81	59.15	26.7	69.36	49.6	25.5	26.28	11.53	10.2	15.56	15.59	8.37	5.81	0.75	5.9
+combined codes left out	split equally	weights	65.76	57.22	11.4	66.08	48.24	26.26	19.12	8.95	13.62	15.93	18.66	9.09	3.02	0.26	11.35
+combined codes left out	split equally	no weights	65.76	59.7	13.21	68.59	50.5	28.15	20.56	9.65	13.82	16.37	17.62	8.94	2.77	0.25	10.01
+combined codes left out	full weight to each	weights	65.76	58.91	9.59	65.81	52.67	27.38	16.65	13.77	12.75	18.02	15.34	8.0	2.4	0.65	12.42
+combined codes left out	full weight to each	no weights	65.76	61.27	11.22	68.45	54.7	28.93	17.73	14.78	12.74	18.5	14.45	7.94	2.2	0.66	11.0
+combined codes left out	lowest code	weights	65.76	56.98	13.89	65.85	48.0	27.3	20.4	9.78	14.45	16.14	17.13	8.84	2.68	0.35	10.23
+combined codes left out	lowest code	no weights	65.76	59.42	17.61	68.34	50.18	29.27	21.88	10.53	14.42	16.57	16.18	8.66	2.44	0.34	8.98
+code read as SOC 2010	split equally	weights	57.03	58.81	11.66	71.18	46.24	25.13	17.04	9.65	14.33	16.32	17.45	10.48	2.27	0.27	12.2
+code read as SOC 2010	split equally	no weights	57.03	61.05	13.37	73.23	48.29	26.97	18.33	10.37	14.64	16.69	16.65	10.27	2.1	0.25	10.69
+code read as SOC 2010	full weight to each	weights	57.03	59.3	16.16	70.26	49.51	26.56	13.91	12.99	13.2	19.37	14.43	9.64	1.99	0.68	13.79
+code read as SOC 2010	full weight to each	no weights	57.03	61.38	13.97	72.48	51.31	28.08	14.83	13.94	13.37	19.84	13.79	9.56	1.85	0.67	12.16
+code read as SOC 2010	lowest code	weights	57.03	58.52	12.54	70.89	45.94	26.14	18.22	10.33	13.4	17.12	16.7	10.17	1.9	0.37	11.79
+code read as SOC 2010	lowest code	no weights	57.03	60.7	14.87	72.92	47.9	28.08	19.54	11.09	13.61	17.51	15.92	9.93	1.74	0.35	10.32

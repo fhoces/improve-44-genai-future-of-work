@@ -1,0 +1,6 @@
+run,share_percent,median_used
+default,55.89222653086694,-0.02357305
+a: median over the 774 SOC occupations,56.418495656801085,-0.05119285
+b: no survey weights,58.57832867286352,-0.02357305
+c: a worker split equally across the ISCO codes reached,56.127790658446244,-0.02357305
+d: employment-weighted averages in the crosswalk,55.40707680789193,-0.012769056337869773
