@@ -5,8 +5,8 @@
 | Study | Gen-AI: Artificial Intelligence and the Future of Work |
 | Authors | Mauro Cazzaniga, Florence Jaumotte, Longji Li, Giovanni Melina, Augustus J. Panton, Carlo Pizzinelli, Emma Rockall and Marina M. Tavares, 2024 |
 | Version used | IMF Staff Discussion Note SDN/2024/001, corrected edition of 1 March 2024, https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 5 of 7: the whole chain runs from public data and the main number misses; marks "our code" and "our choices for unstated parameters" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 4 of 6: the whole chain runs from public data and the main number misses; marks "our code" and "our choices for unstated parameters" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 21 November 2026) and Claude Opus 5.6 (code, checks, report), checked and corrected by a second agent of the same model, under the census project's improvement protocol |
 | Cost | 5.06 dollars at API list prices: 2.48 for the searches, the code and its checks and 2.58 for the second check, both of 22 December |
