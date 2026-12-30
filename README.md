@@ -4,6 +4,8 @@ IMF Staff Discussion Note SDN/2024/001, corrected edition of 1 March 2024.
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 29 December 2026: 5 of 6.** The census project's match rule changed that day to within 10 percent of the printed number, with no rounding condition; see the note of that date at the end of the report. 29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code,
 written from the authors' description, that computes the share of US employment in occupations with high exposure to AI
 from public files. The result, 55.9 percent, misses the published "almost 60". The repository holds none of the authors'

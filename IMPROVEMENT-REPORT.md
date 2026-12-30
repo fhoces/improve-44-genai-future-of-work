@@ -6,7 +6,7 @@
 | Authors | Mauro Cazzaniga, Florence Jaumotte, Longji Li, Giovanni Melina, Augustus J. Panton, Carlo Pizzinelli, Emma Rockall and Marina M. Tavares, 2024 |
 | Version used | IMF Staff Discussion Note SDN/2024/001, corrected edition of 1 March 2024, https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379 |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 4 of 6: the whole chain runs from public data and the main number misses; marks "our code" and "our choices for unstated parameters" |
+| Census score after | 5 of 6 since 29 December 2026 (matches, from processed data or inputs as printed), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6: the whole chain runs from public data and the main number misses; marks "our code" and "our choices for unstated parameters" |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 21 November 2026) and Claude Opus 5.6 (code, checks, report), checked and corrected by a second agent of the same model, under the census project's improvement protocol |
 | Cost | 5.06 dollars at API list prices: 2.48 for the searches, the code and its checks and 2.58 for the second check, both of 22 December |
@@ -204,3 +204,9 @@ needs the folder `Input` of that repository and the first command's outputs in `
   the values read from Figure 6; `out/`, the choices, the results and the comparisons (`after_*.tsv` came after the miss;
   `index_isco.csv` and `acs_isco.csv` are made by `run_all.sh` and left out, see section 8);
   `inputs/SOURCES.tsv`, the files to download; `log/`, the versions, the time the choices were fixed and the second check.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. 55.9 percent against "almost 60" is 6.8 percent below: a match.
+
+29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
